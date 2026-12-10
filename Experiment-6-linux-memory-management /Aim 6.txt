@@ -1,2 +1,0 @@
-Aim:
-To use the Linux memory management commands (free, vmstat) and the allocation calls malloc and sbrk, and to analyse how memory is allocated to and used by running processes.
