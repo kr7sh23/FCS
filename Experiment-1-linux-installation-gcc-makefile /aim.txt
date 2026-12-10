@@ -1,2 +1,0 @@
-Aim:
-To install and configure Ubuntu Linux, compile and execute a C program using the GCC compiler, use time stamps, and automate the build with a Makefile.
